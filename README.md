@@ -17,11 +17,19 @@ appear there. Each add-on therefore wraps that function and appends one row.
 The appended block is marked, can be removed from the add-on's own menu, and
 leaves a backup (`listing.py.<addon-id>.bak`) of the unpatched file.
 
+## Ready-to-install ZIP files
+
+- [script.a4k2elementum-1.2.1.zip](script.a4k2elementum-1.2.1.zip)
+- [script.a4k2ta-1.0.0.zip](script.a4k2ta-1.0.0.zip)
+
+Each ZIP contains a single folder named after the add-on id, with `addon.xml`
+first, so it can be installed directly in Kodi.
+
 ## Installation
 
-1. Copy the add-on folder (for example `script.a4k2ta`) into
-   `.../kodi/addons/`, or install a release ZIP from Kodi via
-   **Settings → Add-ons → Install from ZIP file**.
+1. Download one of the ZIP files above onto the Kodi device, then use
+   **Settings → Add-ons → Install from ZIP file**. Alternatively, copy the
+   add-on folder (for example `script.a4k2ta`) into `.../kodi/addons/`.
 2. Open the add-on from **Add-ons → Program add-ons**.
 3. Choose **Add row to A4K menu**.
 4. Restart A4KStreaming (or Kodi).
