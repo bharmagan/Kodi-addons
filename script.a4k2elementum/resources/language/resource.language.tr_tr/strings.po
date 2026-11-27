@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.a4k2elementum\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#32000"
+msgid "Search in Elementum"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Play in Elementum"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Search in Elementum (edit query)"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Elementum (plugin.video.elementum) is not installed."
+msgstr ""
+
+msgctxt "#32006"
+msgid "No title to search for."
+msgstr ""
+
+msgctxt "#32007"
+msgid "Elementum search query"
+msgstr ""
+
+msgctxt "#32008"
+msgid "Searching in Elementum"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Add the \"Choose source in Elementum\" row to A4KStreaming"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Remove from A4KStreaming"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Status"
+msgstr ""
+
+msgctxt "#32013"
+msgid "A4KStreaming (plugin.video.a4kstreaming) is not installed."
+msgstr ""
+
+msgctxt "#32014"
+msgid "Row added. Close and reopen A4KStreaming (or restart Kodi); \"Choose source in Elementum\" will appear in the title's \"...\" menu."
+msgstr ""
+
+msgctxt "#32015"
+msgid "The row is already added, nothing changed."
+msgstr ""
+
+msgctxt "#32016"
+msgid "Row removed. Close and reopen A4KStreaming."
+msgstr ""
+
+msgctxt "#32017"
+msgid "The file could not be updated (no write permission, or it changed)."
+msgstr ""
+
+msgctxt "#32018"
+msgid "A4KStreaming's listing.py was not found."
+msgstr ""
+
+msgctxt "#32019"
+msgid "Close"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Row is added."
+msgstr ""
+
+msgctxt "#32021"
+msgid "Row is not added."
+msgstr ""
+
+msgctxt "#32022"
+msgid "Choose source in Elementum (seeds / size)"
+msgstr ""

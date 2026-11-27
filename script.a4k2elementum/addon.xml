@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.a4k2elementum"
+       name="A4K to Elementum"
+       version="1.2.1"
+       provider-name="local">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="plugin.video.a4kstreaming" version="0.0.0" optional="true"/>
+        <import addon="plugin.video.elementum" version="0.0.0" optional="true"/>
+    </requires>
+
+    <!-- Program add-on: adds/removes a row in A4KStreaming's "..." menu -->
+    <extension point="xbmc.python.script" library="main.py"/>
+
+    <!-- Context menu in Kodi's own lists (Library, local lists) -->
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="main.py" args="search">
+                <label>32000</label>
+                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow) | String.IsEqual(ListItem.DBTYPE,episode) | String.IsEqual(ListItem.DBTYPE,season)] | !String.IsEmpty(ListItem.IMDBNumber)</visible>
+            </item>
+            <item library="main.py" args="play">
+                <label>32001</label>
+                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow) | String.IsEqual(ListItem.DBTYPE,episode) | String.IsEqual(ListItem.DBTYPE,season)] | !String.IsEmpty(ListItem.IMDBNumber)</visible>
+            </item>
+            <item library="main.py" args="edit">
+                <label>32002</label>
+                <visible>[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow) | String.IsEqual(ListItem.DBTYPE,episode) | String.IsEqual(ListItem.DBTYPE,season)] | !String.IsEmpty(ListItem.IMDBNumber)</visible>
+            </item>
+        </menu>
+    </extension>
+
+    <extension point="kodi.addon.metadata">
+        <summary lang="tr">Searches in Elementum for the title you found in A4KStreaming.</summary>
+        <summary lang="en">Search the title you found in A4KStreaming in Elementum.</summary>
+        <description lang="tr">A4KStreaming's own "..." menu is not Kodi's context menu, so Kodi context-menu add-ons (including context.elementum) never appear in it. This add-on adds a "Choose source in Elementum" row to that menu by appending a small, reversible block to A4KStreaming's listing.py. The row opens the title in Elementum's own source picker, where seeds/peers, file size, resolution and provider are visible. It also adds the same rows to Kodi's native context menus. Use only with content you have the rights to.</description>
+        <description lang="en">A4KStreaming's own "..." menu is not Kodi's context menu, so Kodi context-menu add-ons (including context.elementum) never appear in it. This add-on adds a "Choose source in Elementum" row to that menu by appending a small, reversible block to A4KStreaming's listing.py. The row opens the title in Elementum's own source picker, where seeds/peers, file size, resolution and provider are visible. It also adds the same rows to Kodi's native context menus. Use only with content you have the rights to.</description>
+        <disclaimer lang="tr">This add-on does not host or distribute any content. Use at your own responsibility.</disclaimer>
+        <disclaimer lang="en">This add-on does not host or distribute any content. Use at your own responsibility.</disclaimer>
+        <license>MIT</license>
+        <platform>all</platform>
+    </extension>
+</addon>
